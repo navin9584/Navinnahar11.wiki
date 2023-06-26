@@ -23,7 +23,7 @@ React is an efficient, flexible, open-source front-end javaScript library create
  
 * SEO Friendly: React allows server-side rendering, which boosts the SEO of an application
 
-**4 What are the limitations of React?**
+**4. What are the limitations of React?**
 * The first thing is that React is not a fully-fledged framework. It is just a JavaScript library.
 * The beginner programmer might face difficulties understanding React fully.
 * There are numerous components in React, which might take time to grasp all the benefits fully.
@@ -31,4 +31,16 @@ React is an efficient, flexible, open-source front-end javaScript library create
 
 **5 What are the differences between class components and functional components?**
 
-![classvsfunction]("C:\Users\Navin Nahar\Pictures\classvsfunction.webp")
+   [classfunction](https://files.codingninjas.in/article_images/top-react-hooks-interview-questions-1-1659060149.webp)
+
+**5. What do you know about React props?**
+
+In react, the prop stands for "Properties". They are plain JavaScript objects. Every React Component accepts a single object argument, known as the props. You can pass these props from one component to another 
+
+**6. What do you understand by React state?**
+
+In React, the states are plain JavaScript objects. The state is used to contain data or information about the component. The state of a component can change over time. Whenever the state changes, it re-renders.
+
+**7. What is the difference between state and props in React?**
+
+[statevsprops](https://files.codingninjas.in/article_images/top-react-hooks-interview-questions-2-1659060149.jpg)
