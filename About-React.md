@@ -28,3 +28,7 @@ React is an efficient, flexible, open-source front-end javaScript library create
 * The beginner programmer might face difficulties understanding React fully.
 * There are numerous components in React, which might take time to grasp all the benefits fully.
 * The coding might become complex using JSX.
+
+**5 What are the differences between class components and functional components?**
+
+![classvsfunction]("C:\Users\Navin Nahar\Pictures\classvsfunction.webp")
