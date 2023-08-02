@@ -9,7 +9,8 @@ run from **C:\Program Files\Java\jdkx.x.x_x\bin**
 
 2. Keytool will ask you
 
-Password
+* Password
+
 * First & last name
 
 * Organizational unit
